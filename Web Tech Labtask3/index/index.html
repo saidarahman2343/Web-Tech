@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JavaScript Tasks</title>
+</head>
+
+<body>
+
+<h2>JavaScript Tasks Output</h2>
+<p id="swap"></p>
+<p id="square"></p>
+<p id="largest"></p>
+
+<script>
+
+// Task 1: Swap two variables without using a third variable
+
+let a = 10;
+let b = 20;
+
+a = a + b;
+b = a - b;
+a = a - b;
+
+document.getElementById("swap").innerHTML =
+"After swapping: a = " + a + " , b = " + b;
+
+
+
+// Task 2: Function square(n) and call it for numbers 1 to 10
+
+function square(n) {
+    return n * n;
+}
+
+let squareResult = "Squares from 1 to 10: <br>";
+
+for(let i = 1; i <= 10; i++) {
+    squareResult += "Square of " + i + " = " + square(i) + "<br>";
+}
+
+document.getElementById("square").innerHTML = squareResult;
+
+
+
+// Task 3: Find the largest number in an array using loop
+
+let numbers = [12, 45, 7, 89, 34, 90, 23];
+
+let largest = numbers[0];
+
+for(let i = 1; i < numbers.length; i++) {
+    if(numbers[i] > largest) {
+        largest = numbers[i];
+    }
+}
+
+document.getElementById("largest").innerHTML =
+"Largest number in the array = " + largest;
+
+</script>
+
+</body>
+</html>
