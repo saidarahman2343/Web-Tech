@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Contact Form</h2>
+
+<form>
+
+<label>First Name (required)</label><br>
+<input type="text" name="firstname" required><br><br>
+
+<label>Last Name (required)</label><br>
+<input type="text" name="lastname" required><br><br>
+
+<label>Gender (required)</label><br>
+<input type="radio" name="gender" value="Male" required> Male
+<input type="radio" name="gender" value="Female"> Female
+<br><br>
+
+<label>Email (required)</label><br>
+<input type="email" name="email" required>
+<br><br>
+
+<label>Company</label><br>
+<input type="text" name="company">
+<br><br>
+
+<label>Reason of Contact (required)</label><br>
+<input type="radio" name="reason" value="Projects" required> Projects<br>
+<input type="radio" name="reason" value="Thesis"> Thesis<br>
+<input type="radio" name="reason" value="Job"> Job
+<br><br>
+
+<label>Topics (required)</label><br>
+<input type="checkbox" name="topic1"> Web Development<br>
+<input type="checkbox" name="topic2"> Mobile Development<br>
+<input type="checkbox" name="topic3"> AI/ML Development
+<br><br>
+
+<label>Consultation Date (required)</label><br>
+<input type="date" name="date" required>
+<br><br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
